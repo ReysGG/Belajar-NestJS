@@ -14,7 +14,7 @@ export class KaryawanController {
 
   // Akses: GET http://localhost:3000/karyawan
   @Get() 
-  findAll(): string {
+  findAll(): string { // ini fungsi
     return 'Ini aksi mengembalikan semua data karyawan';
   }
 
